@@ -6,10 +6,15 @@
         {
           "type": "host",
           "value": "barbershop-la-prod.vercel.app"
+        },
+        {
+          "type": "header",
+          "key": "sec-fetch-mode",
+          "value": "navigate"
         }
       ],
       "destination": "https://barbershop-la.vercel.app/:path*",
-      "permanent": true
+      "permanent": false
     }
   ],
   "rewrites": [
